@@ -1,16 +1,44 @@
-# React + Vite
+# e-PlantShopping - Paradise Nursery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Name
 
-Currently, two official plugins are available:
+e-PlantShopping - Paradise Nursery
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Description
 
-## React Compiler
+Paradise Nursery is a React-based online plant shopping application.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application allows users to browse plants by category, add plants to a shopping cart, increase or decrease quantities, remove plants from the cart, view the total cart amount, continue shopping, and proceed to checkout.
 
-## Expanding the ESLint configuration
+## Plant Categories
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Indoor Plants
+- Aromatic Plants
+- Succulent Plants
+
+Each category contains six unique plants.
+
+## Technologies Used
+
+- React
+- JavaScript
+- Vite
+- Redux Toolkit
+- React Redux
+- HTML
+- CSS
+
+## Features
+
+- Paradise Nursery landing page
+- Get Started button
+- Plant categories
+- Six plants in each category
+- Add to Cart functionality
+- Cart quantity counter
+- Increase and decrease quantity
+- Remove items from cart
+- Dynamic total cart amount
+- Continue Shopping
+- Checkout
+- About Us section
