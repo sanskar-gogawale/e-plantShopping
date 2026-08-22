@@ -18,7 +18,9 @@ function Navbar() {
         <a href="#home">Home</a>
         <a href="#plants">Plants</a>
         <a href="#about">About Us</a>
-        <a href="#cart">🛒 Cart ({cartCount})</a>
+        <a href="#cart" className="cart-link">
+          🛒 Cart ({cartCount})
+        </a>
       </div>
     </nav>
   );

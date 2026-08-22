@@ -14,70 +14,51 @@ function CartItem() {
     0
   );
 
-  if (cartItems.length === 0) {
-    return (
-      <section id="cart" className="cart-section">
-        <h2>Your Cart</h2>
-        <p>Your cart is empty.</p>
-        <a href="#plants" className="shop-button">
-          Continue Shopping
-        </a>
-      </section>
-    );
-  }
-
   return (
     <section id="cart" className="cart-section">
-      <h2>Your Shopping Cart</h2>
+      <h2>Shopping Cart</h2>
 
-      {cartItems.map((item) => (
-        <div className="cart-item" key={item.id}>
-          <img src={item.image} alt={item.name} />
+      {cartItems.length === 0 ? (
+        <p>Your cart is empty.</p>
+      ) : (
+        <div className="cart-container">
+          {cartItems.map((item) => (
+            <div className="cart-item" key={item.id}>
+              <div>
+                <h3>{item.name}</h3>
+                <p>${item.price.toFixed(2)}</p>
+              </div>
 
-          <div>
-            <h3>{item.name}</h3>
-            <p>Unit Price: ${item.price.toFixed(2)}</p>
+              <div className="quantity-controls">
+                <button
+                  onClick={() => dispatch(decreaseQuantity(item.id))}
+                >
+                  -
+                </button>
 
-            <button
-              onClick={() => dispatch(decreaseQuantity(item.id))}
-            >
-              -
-            </button>
+                <span>{item.quantity}</span>
 
-            <span> {item.quantity} </span>
+                <button
+                  onClick={() => dispatch(increaseQuantity(item.id))}
+                >
+                  +
+                </button>
+              </div>
 
-            <button
-              onClick={() => dispatch(increaseQuantity(item.id))}
-            >
-              +
-            </button>
+              <button
+                className="remove-button"
+                onClick={() => dispatch(removeFromCart(item.id))}
+              >
+                Remove
+              </button>
+            </div>
+          ))}
 
-            <p>
-              Subtotal: $
-              {(item.price * item.quantity).toFixed(2)}
-            </p>
-
-            <button
-              onClick={() => dispatch(removeFromCart(item.id))}
-            >
-              Delete
-            </button>
+          <div className="cart-total">
+            <h3>Total: ${total.toFixed(2)}</h3>
           </div>
         </div>
-      ))}
-
-      <h2>Total: ${total.toFixed(2)}</h2>
-
-      <a href="#plants" className="shop-button">
-        Continue Shopping
-      </a>
-
-      <button
-        className="checkout-button"
-        onClick={() => alert("Checkout functionality coming soon!")}
-      >
-        Checkout
-      </button>
+      )}
     </section>
   );
 }
