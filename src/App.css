@@ -182,3 +182,17 @@
     border-right-color: var(--border);
   }
 }
+.cart-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.cart-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.cart-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
