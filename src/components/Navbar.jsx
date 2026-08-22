@@ -11,17 +11,14 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="logo">
-        🌱 e-PlantShopping
+        🌱 Paradise Nursery
       </div>
 
       <div className="nav-links">
         <a href="#home">Home</a>
         <a href="#plants">Plants</a>
         <a href="#about">About Us</a>
-
-        <a href="#cart" className="cart-link">
-          🛒 Cart ({cartCount})
-        </a>
+        <a href="#cart">🛒 Cart ({cartCount})</a>
       </div>
     </nav>
   );
